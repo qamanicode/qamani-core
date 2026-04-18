@@ -1,0 +1,40 @@
+# QAMANI Core (@qamani/core)
+
+The official implementation of **QAMANI: The Sovereign Programming Language**.
+
+## Introduction
+QAMANI is a transpiler that allows developers to write code using Sovereign syntax (Legacy/Imperial English and Eternal/Arabic) and transpile it directly into executable Python 3.
+
+## Installation
+```bash
+npm install @qamani/core
+```
+
+## Usage
+### CLI
+```bash
+qamani run script.qamani
+```
+
+### Programming Example
+```qamani
+## Sovereign Imperial
+legacy greet(name):
+    display("Hello, " + name)
+
+## Sovereign Arabic
+مهمة تحية(الاسم):
+    اطبع("مرحباً " + الاسم)
+
+formula truth:
+    greet("Sovereign User")
+    تحية("المستخدم القماني")
+```
+
+## Repository Structure
+- `qamani-compiler.js`: The core transpilation engine using Regex.
+- `QAMANI_BLUEPRINT.md`: The complete grammar rules (The Constitution).
+- `index.js`: API entry point for integration.
+
+## License
+Sovereign Rights Reserved © 2026 QAMANI Tech System.

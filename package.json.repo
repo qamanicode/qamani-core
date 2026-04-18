@@ -1,0 +1,25 @@
+{
+  "name": "@qamani/core",
+  "version": "1.0.0",
+  "description": "The core engine of QAMANI: The Sovereign Programming Language",
+  "main": "index.js",
+  "bin": {
+    "qamani": "qamani-compiler.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "qamani",
+    "sovereign",
+    "language",
+    "python",
+    "transpiler",
+    "arabic"
+  ],
+  "author": "QAMANI Tech System",
+  "license": "Sovereign-1.0",
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}

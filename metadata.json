@@ -1,0 +1,6 @@
+{
+  "name": "QAMANI Sovereign Language",
+  "description": "Independent repository for the QAMANI programming language (@qamani/core). A sovereign transpiler converting Imperial and Arabic keywords to Python.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
